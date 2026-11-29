@@ -80,9 +80,9 @@ def M(label, routes=(), legacy=False):
 PRESETS = [
     # ── Monumental & Cathedral Choirs ──────────────────────────────────────────────────────────────────
     dict(
-        name="Cathedral of Dunes", category=CAT_CHOIR,
+        name="Cathedral of Sands", category=CAT_CHOIR,
         tags=["choir", "satb", "epic", "cinematic", "widescreen", "cathedral", "air", "pad"],
-        description="Dune-scale SATB wall: 22 singers over a desert-deep sub, open cathedral air and slow orbiting vowels.",
+        description="Desert-scale SATB wall: 22 singers over a seismic sand-deep sub, open cathedral air and slow orbiting vowels.",
         params=dict(pX=0.50, pY=0.84, orb=1, oR=0.06, oD=0.16, reg=4, sz=22, spr=0.62, vib=0.34, att=0.60, rel=2.6,
                     onM=0, onA=0.24, ten=0.70, br=0.18, thr=-1.0, foc=0.66, sub=0.60, crn=0.42, drv=0.20, tape=0.06,
                     oxd=0.10, spT=0, spM=0.40, spD=0.78, spDm=0.32, shim=0.28, expr=0.80, gain=-4.5,

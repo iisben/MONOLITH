@@ -100,7 +100,7 @@ namespace
         });
 
         list.push_back ({
-            "02. Arrakis Horizon",
+            "02. Red Sand Horizon",
             "Epic Cinematic",
             "Colossal throat-singing sub swarm meeting blazing cathedral sopranos across arid stone.",
             {
@@ -209,11 +209,11 @@ namespace
         });
 
         // ====================================================================
-        // CATEGORY 2: Lorn & Industrial Dystopia (7)
+        // CATEGORY 2: Industrial Dystopia (7)
         // ====================================================================
         list.push_back ({
-            "09. Acid Rain Vault",
-            "Lorn & Dystopia",
+            "09. Black Rain Vault",
+            "Industrial Dystopia",
             "Saturated slow-drifting tape choir echoing inside a rain-slick concrete silo.",
             {
                 { phonemeX, 0.16f }, { phonemeY, 0.46f }, { registerMode, 1.0f },
@@ -228,7 +228,7 @@ namespace
 
         list.push_back ({
             "10. Subterranean Hum",
-            "Lorn & Dystopia",
+            "Industrial Dystopia",
             "Chest-rattling Basso Profundo closed-mouth hum + asymmetric analog grit.",
             {
                 { phonemeX, 0.28f }, { phonemeY, 0.14f }, { registerMode, 0.0f },
@@ -243,7 +243,7 @@ namespace
 
         list.push_back ({
             "11. Broken Cassette Angel",
-            "Lorn & Dystopia",
+            "Industrial Dystopia",
             "Melancholic alto/soprano choir melting in heavy magnetic wow, flutter, and oxide.",
             {
                 { phonemeX, 0.24f }, { phonemeY, 0.62f }, { registerMode, 2.0f },
@@ -259,7 +259,7 @@ namespace
 
         list.push_back ({
             "12. Brutalist Concrete",
-            "Lorn & Dystopia",
+            "Industrial Dystopia",
             "Stark short architectural reflections + heavy pre-summed tube drive.",
             {
                 { phonemeX, 0.52f }, { phonemeY, 0.74f }, { registerMode, 4.0f },
@@ -275,7 +275,7 @@ namespace
 
         list.push_back ({
             "13. Rust & Marrow",
-            "Lorn & Dystopia",
+            "Industrial Dystopia",
             "Dark formant-shifted tenor drone with dense sub-harmonic chest weight.",
             {
                 { phonemeX, 0.18f }, { phonemeY, 0.56f }, { orbitEnable, 1.0f }, { orbitRate, 0.11f }, { orbitDepth, 0.18f },
@@ -289,8 +289,8 @@ namespace
         });
 
         list.push_back ({
-            "14. Anvil Ghost",
-            "Lorn & Dystopia",
+            "14. Foundry Ghost",
+            "Industrial Dystopia",
             "Hollow 'Oo' vowel drift floating above a distorted sub-abyss floor.",
             {
                 { phonemeX, 0.12f }, { phonemeY, 0.36f }, { orbitEnable, 1.0f }, { orbitRate, 0.14f }, { orbitDepth, 0.26f },
@@ -305,7 +305,7 @@ namespace
 
         list.push_back ({
             "15. Static Horizon",
-            "Lorn & Dystopia",
+            "Industrial Dystopia",
             "Oxide-damped lo-fi choral pad trembling with micro-pitch tape entropy.",
             {
                 { phonemeX, 0.44f }, { phonemeY, 0.52f }, { registerMode, 4.0f },

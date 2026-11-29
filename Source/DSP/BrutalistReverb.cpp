@@ -43,7 +43,7 @@ namespace
     constexpr std::array<SpaceProfile, 4> kSpaceProfiles {{
         // 0: Cathedral (Towering liturgical decay + airy +12st shimmer)
         { 1.18, 24.0, 0.25, 1.15, 1800.0, 0.52,  12.00,  12.00, 0.28 },
-        // 1: Concrete Silo (Lorn cold dark reflections + sub-octave -12st weight)
+        // 1: Concrete Silo (Industrial cold dark reflections + sub-octave -12st weight)
         { 0.62,  9.0, 0.60, 0.72, 1250.0, 0.18, -12.00, -12.00, 0.24 },
         // 2: Obsidian Abyss (Massive modulated low-mid gloom + dark -12st/+7st blend)
         { 1.48, 34.0, 0.20, 1.35,  920.0, 0.85, -12.00,   7.00, 0.28 },

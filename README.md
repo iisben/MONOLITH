@@ -14,7 +14,7 @@ Five raw single-instance renders straight out of MONOLITH II (48 kHz, no externa
 
 > **Tip:** GitHub mutes embedded videos by default — click the speaker icon in any player to unmute.
 
-### 1. Cathedral of Dunes — *Monumental & Cathedral Choirs*
+### 1. Cathedral of Sands — *Monumental & Cathedral Choirs*
 
 https://github.com/user-attachments/assets/f6501bac-df2f-47d0-9cf3-849b4c02df4c
 

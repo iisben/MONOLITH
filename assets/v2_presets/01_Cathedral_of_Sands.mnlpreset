@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<MonolithPreset version="2" name="Cathedral of Dunes" author="Monolith Audio" category="Monumental &amp; Cathedral Choirs" tags="choir,satb,epic,cinematic,widescreen,cathedral,air,pad,flagship,monolith ii" description="Dune-scale SATB wall: 22 singers over a desert-deep sub, open cathedral air and slow orbiting vowels." favorite="0">
+<MonolithPreset version="2" name="Cathedral of Sands" author="Monolith Audio" category="Monumental &amp; Cathedral Choirs" tags="choir,satb,epic,cinematic,widescreen,cathedral,air,pad,flagship,monolith ii" description="Desert-scale SATB wall: 22 singers over a seismic sand-deep sub, open cathedral air and slow orbiting vowels." favorite="0">
   <MacroLabels m1="SIZE" m2="AIR" m3="DARKNESS" m4="DEPTH"/>
   <Params>
     <Param id="phoneme_x" value="0.5"/>

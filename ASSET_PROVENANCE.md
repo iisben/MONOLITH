@@ -35,7 +35,7 @@ Do not ship or publish that history, or any build made before Stage 7.
 | Breath Exhale | 08 Moonlit Mezzo | Original (synthesised) |
 | Breath Inhale | — (unused) | Original (synthesised) |
 | Whisper Wind | 13 Obsidian Rite, 20 Aeolian Drift | Original (synthesised) |
-| Cathedral Air | 01 Cathedral of Dunes | Original (synthesised) |
+| Cathedral Air | 01 Cathedral of Sands | Original (synthesised) |
 | Breathing Choir Drone | 16 Leviathan Vigil, 18 Breathing Nebula | Original (synthesised) |
 | Guardian Halo | 04 Seraphim Ascendant, 17 Prism Bloom | Original (synthesised) |
 | Gospel Ooh Swell | 02 Basilica Eternal | Original (synthesised) |
