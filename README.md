@@ -10,17 +10,27 @@
 
 ## Cinematic Preset Demos
 
-Five raw single-instance renders straight out of MONOLITH II (48 kHz, no external FX or layering). Click any waveform card to play or download the demo (`.mp4`):
+Five raw single-instance renders straight out of MONOLITH II (48 kHz, no external FX or layering — click the speaker icon in any player to unmute):
 
-[![Cathedral of Dunes — Monumental Choir](docs/demos/01_cathedral_of_dunes.png)](https://github.com/iisben/MONOLITH/raw/main/docs/demos/01_cathedral_of_dunes.mp4)
+### 1. Cathedral of Dunes — *Monumental & Cathedral Choirs*
 
-[![Siege of Giants — Trailer Fortissimo](docs/demos/02_siege_of_giants.png)](https://github.com/iisben/MONOLITH/raw/main/docs/demos/02_siege_of_giants.mp4)
+https://github.com/user-attachments/assets/f6501bac-df2f-47d0-9cf3-849b4c02df4c
 
-[![Seraphim Ascendant — Ethereal Ascension](docs/demos/03_seraphim_ascendant.png)](https://github.com/iisben/MONOLITH/raw/main/docs/demos/03_seraphim_ascendant.mp4)
+### 2. Siege of Giants — *Trailer Fortissimo*
 
-[![Obsidian Rite — Dark Cinematic](docs/demos/04_obsidian_rite.png)](https://github.com/iisben/MONOLITH/raw/main/docs/demos/04_obsidian_rite.mp4)
+https://github.com/user-attachments/assets/9935c014-00f9-4758-a751-1bf481d44e7d
 
-[![Bowed Spirit Choir — Cinematic Hybrid](docs/demos/05_bowed_spirit_choir.png)](https://github.com/iisben/MONOLITH/raw/main/docs/demos/05_bowed_spirit_choir.mp4)
+### 3. Seraphim Ascendant — *Ethereal Ascension*
+
+https://github.com/user-attachments/assets/ea2da46a-b644-4f8f-957b-a95f96d2e1c8
+
+### 4. Obsidian Rite — *Dark Cinematic & Witch House Rituals*
+
+https://github.com/user-attachments/assets/69d0b05f-96a6-46b2-8908-3aa4ad9fae1f
+
+### 5. Bowed Spirit Choir — *Ethereal Hybrids & Evolving Textures*
+
+https://github.com/user-attachments/assets/04fd2b12-8b83-4190-b677-6e000ff5624f
 
 ## The synth
 
