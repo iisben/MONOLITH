@@ -10,7 +10,9 @@
 
 ## Cinematic Preset Demos
 
-Five raw single-instance renders straight out of MONOLITH II (48 kHz, no external FX or layering — click the speaker icon in any player to unmute):
+Five raw single-instance renders straight out of MONOLITH II (48 kHz, no external FX or layering).
+
+> **Tip:** GitHub mutes embedded videos by default — click the speaker icon in any player to unmute.
 
 ### 1. Cathedral of Dunes — *Monumental & Cathedral Choirs*
 
