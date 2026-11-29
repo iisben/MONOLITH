@@ -8,6 +8,20 @@
 
 ![MONOLITH II](docs/images/monolith-main.png)
 
+## Cinematic Preset Demos
+
+Five raw single-instance renders straight out of MONOLITH II (48 kHz, no external FX or layering). Click any waveform card to play or download the demo (`.mp4`):
+
+[![Cathedral of Dunes — Monumental Choir](docs/demos/01_cathedral_of_dunes.png)](https://github.com/iisben/MONOLITH/raw/main/docs/demos/01_cathedral_of_dunes.mp4)
+
+[![Siege of Giants — Trailer Fortissimo](docs/demos/02_siege_of_giants.png)](https://github.com/iisben/MONOLITH/raw/main/docs/demos/02_siege_of_giants.mp4)
+
+[![Seraphim Ascendant — Ethereal Ascension](docs/demos/03_seraphim_ascendant.png)](https://github.com/iisben/MONOLITH/raw/main/docs/demos/03_seraphim_ascendant.mp4)
+
+[![Obsidian Rite — Dark Cinematic](docs/demos/04_obsidian_rite.png)](https://github.com/iisben/MONOLITH/raw/main/docs/demos/04_obsidian_rite.mp4)
+
+[![Bowed Spirit Choir — Cinematic Hybrid](docs/demos/05_bowed_spirit_choir.png)](https://github.com/iisben/MONOLITH/raw/main/docs/demos/05_bowed_spirit_choir.mp4)
+
 ## The synth
 
 | | |
